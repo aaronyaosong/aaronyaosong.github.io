@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T07:50:36+00:00",
-  "count": 160,
+  "generated_at": "2026-12-11T09:25:48+00:00",
+  "count": 162,
   "items": [
     {
       "source": "rocketcoffee.co.nz",
@@ -13,7 +13,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 26.0,
       "updated_at": "2026-11-17T16:09:47+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -39,7 +39,7 @@
       "price_min_nzd": 42.0,
       "price_max_nzd": 42.0,
       "updated_at": "2026-11-20T11:22:24+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -65,7 +65,7 @@
       "price_min_nzd": 32.0,
       "price_max_nzd": 60.0,
       "updated_at": "2026-11-06T09:38:57+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -81,7 +81,7 @@
       "producer": "Brayan Smith",
       "process": "Anaerobic Washed",
       "decaf": false,
-      "description": "Brayan\u2019s Geisha is very complex & sweet, with flavours of Granny Smith apple, purple grape, lychee & Earl Grey tea\n\nRoasted in H-town 26 NOV 2026",
+      "description": "Brayan\u2019s Geisha is very complex & sweet, with flavours of Granny Smith apple, purple grape, lychee & Earl Grey tea\n\nRoasted in H-town 11 DEC 2026",
       "flavour_notes": "Granny Smith Apple, Purple Grape, Lychee, Earl Grey Tea"
     },
     {
@@ -95,7 +95,7 @@
       "price_min_nzd": 45.0,
       "price_max_nzd": 45.0,
       "updated_at": "2026-09-15T11:46:06+12:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -121,7 +121,7 @@
       "price_min_nzd": 40.0,
       "price_max_nzd": 40.0,
       "updated_at": "2026-09-09T08:43:01+12:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -147,7 +147,7 @@
       "price_min_nzd": 45.0,
       "price_max_nzd": 45.0,
       "updated_at": "2026-11-09T11:13:59+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -173,7 +173,7 @@
       "price_min_nzd": 25.0,
       "price_max_nzd": 25.0,
       "updated_at": "2026-11-20T09:42:47+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Landrace",
       "size_prices": [
         {
@@ -199,7 +199,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 26.0,
       "updated_at": "2026-11-16T13:13:00+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -225,7 +225,7 @@
       "price_min_nzd": 35.0,
       "price_max_nzd": 35.0,
       "updated_at": "2026-07-14T11:15:48+12:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -251,7 +251,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 28.0,
       "updated_at": "2026-11-13T15:46:53+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Ruiru 11, SL28, SL34, Batian",
       "size_prices": [
         {
@@ -277,7 +277,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 26.0,
       "updated_at": "2026-12-02T16:31:49+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -303,7 +303,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 26.0,
       "updated_at": "2026-12-10T13:24:54+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -329,7 +329,7 @@
       "price_min_nzd": 45.0,
       "price_max_nzd": 45.0,
       "updated_at": "2026-11-24T17:12:06+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -355,7 +355,7 @@
       "price_min_nzd": 32.0,
       "price_max_nzd": 32.0,
       "updated_at": "2026-11-23T16:47:39+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Pacamara",
       "size_prices": [
         {
@@ -381,7 +381,7 @@
       "price_min_nzd": 38.0,
       "price_max_nzd": 38.0,
       "updated_at": "2026-11-11T15:10:12+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -407,7 +407,7 @@
       "price_min_nzd": 38.0,
       "price_max_nzd": 38.0,
       "updated_at": "2026-11-16T11:04:45+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Catua\u00ed",
       "size_prices": [
         {
@@ -433,7 +433,7 @@
       "price_min_nzd": 75.0,
       "price_max_nzd": 75.0,
       "updated_at": "2026-12-07T17:29:42+13:00",
-      "scraped_at": "2026-12-10T07:29:58+00:00",
+      "scraped_at": "2026-12-11T09:04:54+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -459,7 +459,7 @@
       "price_min_nzd": 20.0,
       "price_max_nzd": 70.0,
       "updated_at": "2023-05-04T12:04:49+12:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -476,7 +476,7 @@
       "process": "Decaf",
       "decaf": true,
       "description": "This is an espresso blend developed by the Swiss Water Decaffeinated Coffee Company. It\u2019s a pre-blend of a natural Ethiopia & a washed El Salvador.\n\nThe blend contains various cultivars which have been decaffeinated using the Swiss Water method\u2026. Read more about the process here..",
-      "flavour_notes": "Fruity, Chocolatey, Nutty"
+      "flavour_notes": "Flavor Notes: Notes Of Chocolate, Nuts, And Fruit"
     },
     {
       "source": "rocketcoffee.co.nz",
@@ -489,7 +489,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 55.0,
       "updated_at": "2021-11-30T12:57:03+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -519,7 +519,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 55.0,
       "updated_at": "2023-07-17T15:26:49+12:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -532,8 +532,8 @@
         }
       ],
       "origin_country": "Colombia",
-      "producer": "Francisco Isidro Pereira",
-      "process": "Washed",
+      "producer": "ASPROTIMAN\u00c1",
+      "process": "Natural",
       "decaf": false,
       "description": "This is our second-best selling espresso blend, it is our darkest [but not dark, oily & roasty] espresso blend.\n\nCurrently it\u2019s a 50:50 blend of Francisco Isidro Pereira from Brasil & ASPROTIMAN\u00c1 from Colombia.\n\nPerfect as a flat white. Dulce is sweet with flavours of milk chocolate & caramel. As a black coffee, you\u2019ll find dark chocolate, brown sugar & roasted almonds.",
       "flavour_notes": "Milk Chocolate, Caramel"
@@ -549,7 +549,7 @@
       "price_min_nzd": 25.0,
       "price_max_nzd": 85.0,
       "updated_at": "2026-11-30T10:07:39+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "Landrace",
       "size_prices": [
         {
@@ -579,7 +579,7 @@
       "price_min_nzd": 35.0,
       "price_max_nzd": 119.0,
       "updated_at": "2026-11-30T06:40:58+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -609,7 +609,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 95.0,
       "updated_at": "2026-11-16T12:35:18+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -639,7 +639,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 88.0,
       "updated_at": "2026-11-12T12:38:11+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -669,7 +669,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 55.0,
       "updated_at": "2023-01-26T08:43:50+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -682,11 +682,11 @@
         }
       ],
       "origin_country": "Colombia, Peru",
-      "producer": "Asociaci\u00f3n San Martin",
+      "producer": "Asociaci\u00f3n San Martin - Peru",
       "process": "Washed",
       "decaf": false,
       "description": "This blend is 40 % Asociaci\u00f3n San Martin - Peru & 60% Asociacion ASOBRIS - Colombia",
-      "flavour_notes": "Floral, Citrus, Berry, Honey, Fruity, Chocolate, Nutty"
+      "flavour_notes": "Fruity, Chocolatey, Nutty"
     },
     {
       "source": "rocketcoffee.co.nz",
@@ -699,7 +699,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 88.0,
       "updated_at": "2026-12-03T09:04:43+13:00",
-      "scraped_at": "2026-12-10T07:31:21+00:00",
+      "scraped_at": "2026-12-11T09:06:22+00:00",
       "varietal": "Castillo",
       "size_prices": [
         {
@@ -729,7 +729,7 @@
       "price_min_nzd": 213.0,
       "price_max_nzd": 708.0,
       "updated_at": "2020-04-18T13:28:09+12:00",
-      "scraped_at": "2026-12-10T07:32:09+00:00",
+      "scraped_at": "2026-12-11T09:07:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -771,10 +771,10 @@
       ],
       "origin_country": "unknown",
       "producer": "Rocket Coffee",
-      "process": "unknown",
+      "process": "Washed",
       "decaf": false,
       "description": "This subscription is for our Rocket Espresso Blend, it's seasonal, changing throughout the year as fresh crop coffee arrives into the country.\n\nThis is for 12 deliveries, choose either 250g, 500g or 1kg, sent weekly, fortnightly or monthly.\n\nFor more information on the current Espresso Blend click here\n\nAll subscriptions include freight.\n\nFor any changes to your subscription or help on coffee brewing of all methods i.e. espresso, plunger etc fire an email through to espresso@rocketcoffee.co.nz",
-      "flavour_notes": "Flavor Notes"
+      "flavour_notes": "Flavor Profile"
     },
     {
       "source": "rocketcoffee.co.nz",
@@ -787,7 +787,7 @@
       "price_min_nzd": 213.0,
       "price_max_nzd": 708.0,
       "updated_at": "2024-12-09T15:47:56+13:00",
-      "scraped_at": "2026-12-10T07:32:09+00:00",
+      "scraped_at": "2026-12-11T09:07:22+00:00",
       "varietal": "Quy = Capoeirinha",
       "size_prices": [
         {
@@ -832,7 +832,7 @@
       "process": "unknown",
       "decaf": false,
       "description": "This subscription is for our Rocket Espresso DULCE, it's seasonal, changing throughout the year as fresh crop coffee arrives into the country.\n\nThis is for 12 deliveries, choose either 250g, 500g or 1kg, sent weekly, fortnightly or monthly.\n\nFor more information on the current Espresso Dulce click here\n\nAll subscriptions include freight.\n\nFor any changes to your subscription or help on coffee brewing of all methods i.e. espresso, plunger etc fire an email through to espresso@rocketcoffee.co.nz",
-      "flavour_notes": "Flavour Notes"
+      "flavour_notes": "Flavour Descriptors"
     },
     {
       "source": "rocketcoffee.co.nz",
@@ -845,7 +845,7 @@
       "price_min_nzd": 213.0,
       "price_max_nzd": 708.0,
       "updated_at": "2022-08-17T11:00:07+12:00",
-      "scraped_at": "2026-12-10T07:32:09+00:00",
+      "scraped_at": "2026-12-11T09:07:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -890,7 +890,7 @@
       "process": "unknown",
       "decaf": false,
       "description": "This subscription is for our Organic espresso blend, it's seasonal, changing throughout the year as fresh crop coffee arrives into the country.\n\nThis is for 12 deliveries, choose either 250g or 500g sent weekly, fortnightly or monthly... because you're prepaying we'll charge the 1kg rate.\n\nFor more information on the current Organic espresso blend click here\n\nAll subscriptions include freight.\n\nFor any changes to your subscription or help on coffee brewing of all methods i.e. espresso, plunger etc fire an email through to espresso@rocketcoffee.co.nz",
-      "flavour_notes": "Flavor Notes, Fruits, Spices, Chocolate, Herbal, Citrus, Nose Notes, Body Notes, Finish Notes"
+      "flavour_notes": "Flavor Notes, Fruits, Spices, Chocolate"
     },
     {
       "source": "rocketcoffee.co.nz",
@@ -903,7 +903,7 @@
       "price_min_nzd": 72.0,
       "price_max_nzd": 480.0,
       "updated_at": "2023-08-10T13:16:19+12:00",
-      "scraped_at": "2026-12-10T07:32:09+00:00",
+      "scraped_at": "2026-12-11T09:07:22+00:00",
       "varietal": "Ruiru 11, SL28, SL34, Batian",
       "size_prices": [
         {
@@ -949,7 +949,7 @@
       "price_min_nzd": 84.0,
       "price_max_nzd": 576.0,
       "updated_at": "2020-03-27T10:38:15+13:00",
-      "scraped_at": "2026-12-10T07:32:09+00:00",
+      "scraped_at": "2026-12-11T09:07:22+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -979,10 +979,10 @@
       ],
       "origin_country": "unknown",
       "producer": "unknown",
-      "process": "Natural",
+      "process": "Washed",
       "decaf": false,
       "description": "The next subscription, No. 344 will be dispatched 15 DEC 2026.",
-      "flavour_notes": "Citrus, Berries, And Tropical Fruit"
+      "flavour_notes": "Citrus, Berries, And Tropical Fruit, Chocolate And Caramel"
     },
     {
       "source": "atomiccoffee.co.nz",
@@ -995,7 +995,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 24.0,
       "updated_at": "2026-11-27T18:00:44+13:00",
-      "scraped_at": "2026-12-10T07:35:21+00:00",
+      "scraped_at": "2026-12-11T09:10:17+00:00",
       "varietal": "Common Costa Rican",
       "size_prices": [
         {
@@ -1007,7 +1007,7 @@
       "producer": "unknown",
       "process": "Honey",
       "decaf": false,
-      "description": "Ever wondered what it's like to make snow angels in a cloud of lavender, rose and white peach? Well, it's a lot like sipping on this honey processed Costa Rica from Las Lajas.\nLight, bright, juicy and silky smooth, this is cloud-nine coffee in espresso form. Meyer lemon, white peach and green grape dance playfully over a creamy pistachio base. A dd mil k and y ou \u2019re d rinki ng lemo n baked cheesecake in l iqui d form .\n\nVariety: Common Costa Rican\nProcessing: Honey\nTasting notes: White Peach, Meyer Lemon, Lavender\nRecomending use: Filter",
+      "description": "Ever wondered what it's like to make snow angels in a cloud of lavender, rose and white peach? Well, it's a lot like sipping on this honey processed Costa Rica from Las Lajas.\nLight, bright, juicy and silky smooth, this is cloud-nine coffee in espresso form. Meyer lemon, white peach and green grape dance playfully over a creamy pistachio base. A dd mil k and y ou \u2019re d rinki ng lemo n baked cheesecake in l iqui d form .\n\nVariety: Common Costa Rican\nProcessing: Honey\nTasting notes: White Peach, Meyer Lemon, Lavender\nRecomending use: Espresso",
       "flavour_notes": "White Peach, Meyer Lemon, Lavender"
     },
     {
@@ -1021,7 +1021,7 @@
       "price_min_nzd": 29.0,
       "price_max_nzd": 29.0,
       "updated_at": "2026-11-27T18:01:12+13:00",
-      "scraped_at": "2026-12-10T07:35:21+00:00",
+      "scraped_at": "2026-12-11T09:10:17+00:00",
       "varietal": "Bourbon, Catimor, Caturra, Maragogype, Pache",
       "size_prices": [
         {
@@ -1047,7 +1047,7 @@
       "price_min_nzd": 25.99,
       "price_max_nzd": 25.99,
       "updated_at": "2026-11-27T18:01:40+13:00",
-      "scraped_at": "2026-12-10T07:35:21+00:00",
+      "scraped_at": "2026-12-11T09:10:17+00:00",
       "varietal": "Ateng, Bor Bor, Catimor, Timor",
       "size_prices": [
         {
@@ -1073,7 +1073,7 @@
       "price_min_nzd": 34.99,
       "price_max_nzd": 34.99,
       "updated_at": "2026-11-27T18:02:02+13:00",
-      "scraped_at": "2026-12-10T07:35:21+00:00",
+      "scraped_at": "2026-12-11T09:10:17+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -1099,8 +1099,8 @@
       "price_min_nzd": 140.0,
       "price_max_nzd": 140.0,
       "updated_at": "2026-11-30T17:05:27+13:00",
-      "scraped_at": "2026-12-10T07:35:21+00:00",
-      "varietal": "unknown",
+      "scraped_at": "2026-12-11T09:10:17+00:00",
+      "varietal": "Guatemala Filter Coffee",
       "size_prices": [
         {
           "size_grams": 250.0,
@@ -1109,10 +1109,10 @@
       ],
       "origin_country": "Guatemala",
       "producer": "Arctic Icosa",
-      "process": "Honey",
+      "process": "unknown",
       "decaf": false,
       "description": "Was $173.99 now $140\n\nFor the trendy iced coffee drinker and summer sipper.\n\nHave that one friend who inhales cold foam over cold brew? This pack has everything they need to brew their very own iced drinks over the summer hols. Complete with a beautiful Arctic Icosa Cold Brewer, Atomic Clear Keep Cup, and a 250g Guatemala Filter Coffee Beans \u2013 your pal will escape the cold coffee withdrawals and stay cool all summer long.\n\nBundle includes:\n\n1x Arctic Icosa Cold brewer\n1x Atomic Clear Keep Cup\n1x Guatemala Filter Coffee beans 250g (pick preferred grind)\n1x Free drink recipe guide",
-      "flavour_notes": "Flavor Notes, Fruits, Spices, Chocolate, Peach, Pineapple, Mango, Caramel, Nuts, Herbal, Citrus, Berry"
+      "flavour_notes": "Flavor Notes, Fruits, Spices, Chocolate"
     },
     {
       "source": "atomiccoffee.co.nz",
@@ -1125,7 +1125,7 @@
       "price_min_nzd": 20.5,
       "price_max_nzd": 82.0,
       "updated_at": "2024-03-01T09:35:47+13:00",
-      "scraped_at": "2026-12-10T07:35:21+00:00",
+      "scraped_at": "2026-12-11T09:10:17+00:00",
       "varietal": "Mundo Novo, Catuai",
       "size_prices": [
         {
@@ -1155,12 +1155,12 @@
       "price_min_nzd": 30.0,
       "price_max_nzd": 30.0,
       "updated_at": "2025-11-12T11:49:06+13:00",
-      "scraped_at": "2026-12-10T07:35:44+00:00",
+      "scraped_at": "2026-12-11T09:10:41+00:00",
       "varietal": "unknown",
       "size_prices": [],
-      "origin_country": "unknown",
+      "origin_country": "Colombia",
       "producer": "unknown",
-      "process": "unknown",
+      "process": "Natural",
       "decaf": false,
       "description": "Not sure which espresso blend you would like most? We\u2019ve made it easier for you to decide by bundling our top-selling blends at a cheeky discounted price.\n\nVeloce (250g) is our flagship blend, the one you\u2019ll find in most cafes serving Atomic. It\u2019s crafted to make a smooth, complex espresso with notes of dark chocolate, cinnamon and stone fruit. and a balanced flat white.\n\nSupremo (250g) is for the \u2018strong\u2019 coffee lovers \u2013 full-bodied, rich in deep chocolate undertones, and elevated by a confectionary sweetness that becomes caramel-like with milk. Our notes for this blend are cacao nibs, marshmallow and clove .\n\nBundle these two classics together and save $6.00!",
       "flavour_notes": "Dark Chocolate, Cinnamon, Stone Fruit"
@@ -1176,7 +1176,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 72.0,
       "updated_at": "2014-07-05T11:55:00+12:00",
-      "scraped_at": "2026-12-10T07:35:44+00:00",
+      "scraped_at": "2026-12-11T09:10:41+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1190,7 +1190,7 @@
       ],
       "origin_country": "Colombia, Ethiopia, Brazil, Peru",
       "producer": "unknown",
-      "process": "Natural",
+      "process": "Washed",
       "decaf": false,
       "description": "Origins\nEthiopia, Sidamo\nColombia, Cauca\nBrazil, Minas Gerais\nPeru, Rodriguez de Mendoza\n\nBody Full & velvety\nAcidity Medium\nFinish Sweet & lingering\nFlavour notes Chocolate, stone fruit, cinnamon\nRecommended use Espresso, stovetop, plunger, Aeropress, filter\n\nRatio: 1:1.5\nGrind size: fine\n\nDOSE: 20.5G\nYIELD: 27-30G\nTIME: 25-31 SEC\n\nOrigins\nEthiopia, Sidamo\nColombia, Cauca\nBrazil, Minas Gerais\nPeru, Rodriguez de Mendoza\n\nBody Full & velvety\nAcidity Medium\nFinish Sweet & lingering\nFlavour notes Chocolate, stone fruit, cinnamon\nRecommended use Espresso, stovetop, plunger, Aeropress, filter\n\nRatio: 1:1.5\nGrind size: fine\n\nDOSE: 20.5G\nYIELD: 27-30G\nTIME: 25-31 SEC\n\nVeloce is our flagship blend - a rich, sweet and complex espresso that pours like velvet. Roasted delicately so notes of bittersweet chocolate, cinnamon spice and ripe stone fruit cut through. Delicious with or without milk, it's true espresso - the aficionados\u2019 choice.",
       "flavour_notes": "Chocolate, Stone Fruit, Cinnamon"
@@ -1206,7 +1206,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 72.0,
       "updated_at": "2014-06-18T14:27:00+12:00",
-      "scraped_at": "2026-12-10T07:35:44+00:00",
+      "scraped_at": "2026-12-11T09:10:41+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1220,7 +1220,7 @@
       ],
       "origin_country": "Guatemala, Brazil, Peru, Tanzania",
       "producer": "unknown",
-      "process": "Decaf",
+      "process": "Washed",
       "decaf": false,
       "description": "Origins\nPeru, Rodr\u00edguez de Mendoza\nGuatemala, Huehuetenango\nBrazil, Minas Gerais\nTanzania, Kagera\n\nBody Smooth & creamy\nAcidity Low\nFinish Soft & sweet\nFlavour notes Cacao nibs, marshmallow, clove\nRecommended use Espresso, stovetop, plunger\n\nRecommended ratio: 1:1.5\nGrind size: fine\n\nDOSE: 19.5G\nYIELD: 26-29G\nTIME: 27-30 SEC\n\nOrigins\nPeru, Rodr\u00edguez de Mendoza\nGuatemala, Huehuetenango\nBrazil, Minas Gerais\nTanzania, Kagera\n\nBody Smooth & creamy\nAcidity Low\nFinish Soft & sweet\nFlavour notes Cacao nibs, marshmallow, clove\nRecommended use Espresso, stovetop, plunger\n\nRecommended ratio: 1:1.5\nGrind size: fine\n\nDOSE: 19.5G\nYIELD: 26-29G\nTIME: 27-30 SEC\n\nCalled Supremo for a reason, it is a blend with remarkable full-bodied sweetness, great depth of flavour and complexity, and lingering clove and cinnamon spice notes. As an espresso, Supremo has strong dark cocoa flavours, a creamy, smooth body and a soft sweet finish.",
       "flavour_notes": "Cacao Nibs, Marshmallow, Clove"
@@ -1236,7 +1236,7 @@
       "price_min_nzd": 21.0,
       "price_max_nzd": 84.0,
       "updated_at": "2014-06-18T14:30:00+12:00",
-      "scraped_at": "2026-12-10T07:35:44+00:00",
+      "scraped_at": "2026-12-11T09:10:41+00:00",
       "varietal": "Lempira, Catuai, Catimor",
       "size_prices": [
         {
@@ -1266,7 +1266,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 18.0,
       "updated_at": "2026-12-07T09:09:33+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Catuai",
       "size_prices": [
         {
@@ -1292,7 +1292,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 104.0,
       "updated_at": "2026-12-07T09:09:33+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Caturra & Catuai",
       "size_prices": [
         {
@@ -1326,7 +1326,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 96.0,
       "updated_at": "2026-12-07T09:09:34+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Red Caturra",
       "size_prices": [
         {
@@ -1360,7 +1360,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 19.0,
       "updated_at": "2026-12-01T09:21:29+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1386,7 +1386,7 @@
       "price_min_nzd": 22.0,
       "price_max_nzd": 264.0,
       "updated_at": "2026-11-09T05:39:11+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1424,7 +1424,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 288.0,
       "updated_at": "2026-11-09T05:39:08+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Catuai",
       "size_prices": [
         {
@@ -1462,7 +1462,7 @@
       "price_min_nzd": 22.0,
       "price_max_nzd": 84.0,
       "updated_at": "2025-11-17T21:56:21+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Jarc 74110 & Jarc 74112",
       "size_prices": [
         {
@@ -1496,7 +1496,7 @@
       "price_min_nzd": 20.0,
       "price_max_nzd": 80.0,
       "updated_at": "2025-02-26T10:31:38+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Mundo Novo, Yellow Catuai, Yellow Catucai",
       "size_prices": [
         {
@@ -1530,7 +1530,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 197.5,
       "updated_at": "2021-06-30T02:52:03+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1568,7 +1568,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 197.5,
       "updated_at": "2021-06-30T03:01:43+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1606,7 +1606,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 197.5,
       "updated_at": "2021-06-30T02:55:07+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1644,7 +1644,7 @@
       "price_min_nzd": 19.5,
       "price_max_nzd": 205.5,
       "updated_at": "2021-06-30T03:00:36+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1682,7 +1682,7 @@
       "price_min_nzd": 19.5,
       "price_max_nzd": 71.0,
       "updated_at": "2024-03-06T01:55:25+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -1716,7 +1716,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 69.0,
       "updated_at": "2025-09-17T21:11:19+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1750,7 +1750,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 197.5,
       "updated_at": "2026-03-03T23:33:07+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1788,7 +1788,7 @@
       "price_min_nzd": 20.0,
       "price_max_nzd": 80.0,
       "updated_at": "2026-05-30T01:00:02+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Colombia, Castillo, Caturra, Catimor And Typica",
       "size_prices": [
         {
@@ -1822,7 +1822,7 @@
       "price_min_nzd": 19.5,
       "price_max_nzd": 210.0,
       "updated_at": "2021-10-26T11:38:17+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Caturra, Castillo And Colombia",
       "size_prices": [
         {
@@ -1860,7 +1860,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 112.0,
       "updated_at": "2026-08-20T20:58:23+12:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -1894,7 +1894,7 @@
       "price_min_nzd": 122.0,
       "price_max_nzd": 122.0,
       "updated_at": "2026-10-13T08:13:37+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "unknown",
       "size_prices": [],
       "origin_country": "Costa Rica",
@@ -1915,7 +1915,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 104.0,
       "updated_at": "2026-12-07T09:09:32+13:00",
-      "scraped_at": "2026-12-10T07:36:36+00:00",
+      "scraped_at": "2026-12-11T09:11:33+00:00",
       "varietal": "Red Bourbon",
       "size_prices": [
         {
@@ -1949,7 +1949,7 @@
       "price_min_nzd": 29.0,
       "price_max_nzd": 29.0,
       "updated_at": "2026-12-07T07:33:05+13:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -1975,7 +1975,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 24.0,
       "updated_at": "2026-09-09T11:23:36+12:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "Ethiopian Heirloom Varieties",
       "size_prices": [
         {
@@ -2001,7 +2001,7 @@
       "price_min_nzd": 30.0,
       "price_max_nzd": 30.0,
       "updated_at": "2026-08-31T13:14:44+12:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "Batian, Ruiru 11, SL28, SL34",
       "size_prices": [
         {
@@ -2027,7 +2027,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 28.0,
       "updated_at": "2026-04-30T08:00:18+12:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "unknown",
       "size_prices": [],
       "origin_country": "unknown",
@@ -2048,7 +2048,7 @@
       "price_min_nzd": 89.0,
       "price_max_nzd": 89.0,
       "updated_at": "2026-12-10T11:12:50+13:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "Maragesha ( Gesha \u00d7 Maragogype)",
       "size_prices": [
         {
@@ -2074,7 +2074,7 @@
       "price_min_nzd": 79.0,
       "price_max_nzd": 79.0,
       "updated_at": "2026-12-10T11:12:39+13:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "Maragesha ( Gesha \u00d7 Maragogype)",
       "size_prices": [
         {
@@ -2100,7 +2100,7 @@
       "price_min_nzd": 79.0,
       "price_max_nzd": 79.0,
       "updated_at": "2026-12-10T11:12:26+13:00",
-      "scraped_at": "2026-12-10T07:38:40+00:00",
+      "scraped_at": "2026-12-11T09:13:40+00:00",
       "varietal": "Maragesha ( Gesha \u00d7 Maragogype)",
       "size_prices": [
         {
@@ -2126,7 +2126,7 @@
       "price_min_nzd": 22.0,
       "price_max_nzd": 79.0,
       "updated_at": "2026-05-04T07:19:50+12:00",
-      "scraped_at": "2026-12-10T07:39:21+00:00",
+      "scraped_at": "2026-12-11T09:14:19+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -2156,7 +2156,7 @@
       "price_min_nzd": 18.5,
       "price_max_nzd": 66.5,
       "updated_at": "2022-07-15T13:56:46+12:00",
-      "scraped_at": "2026-12-10T07:39:21+00:00",
+      "scraped_at": "2026-12-11T09:14:19+00:00",
       "varietal": "Bourbon, Typica",
       "size_prices": [
         {
@@ -2186,7 +2186,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 86.0,
       "updated_at": "2023-05-24T08:53:39+12:00",
-      "scraped_at": "2026-12-10T07:39:21+00:00",
+      "scraped_at": "2026-12-11T09:14:19+00:00",
       "varietal": "Typica, Sidra, Tabi",
       "size_prices": [
         {
@@ -2216,7 +2216,7 @@
       "price_min_nzd": 21.5,
       "price_max_nzd": 82.5,
       "updated_at": "2022-07-15T13:56:00+12:00",
-      "scraped_at": "2026-12-10T07:39:21+00:00",
+      "scraped_at": "2026-12-11T09:14:19+00:00",
       "varietal": "Castillo, Varidad Colombia",
       "size_prices": [
         {
@@ -2246,7 +2246,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 86.0,
       "updated_at": "2025-02-21T15:28:46+13:00",
-      "scraped_at": "2026-12-10T07:39:21+00:00",
+      "scraped_at": "2026-12-11T09:14:19+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -2258,9 +2258,9 @@
           "price_nzd": 86.0
         }
       ],
-      "origin_country": "unknown",
+      "origin_country": "Ethiopia",
       "producer": "unknown",
-      "process": "unknown",
+      "process": "Washed",
       "decaf": false,
       "description": "Trust the roaster with our blends subscription! You'll receive a rotation of our blends, suitable for espresso, plunger and stovetop brewing.\n\nShipping is included for all urban deliveries.\n\nThere is a surcharge on rural deliveries to cover some of the extra cost to ship to these addresses, if you live at a rural address please select your subscription accordingly so we can accurately calculate your shipping costs.\n\nRecipe\n\nThis is a good starting point for all of our espresso coffees. Adjust accordingly to your own preference\n\nGround Coffee: 20g Espresso\n\nWeight out: 25g\n\nContact Time: 25-30 Seconds\n\nRecommended Brewing Age\n\n10 \u2013 28 Days after roast date\n\nSubscriptions\n\nRead more about how subscriptions work here",
       "flavour_notes": "Fruity Notes, Spicy Notes, Chocolate Notes"
@@ -2276,7 +2276,7 @@
       "price_min_nzd": 35.0,
       "price_max_nzd": 35.0,
       "updated_at": "2026-11-17T20:59:02+13:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "Batian/Dtari585",
       "size_prices": [
         {
@@ -2302,7 +2302,7 @@
       "price_min_nzd": 48.0,
       "price_max_nzd": 108.0,
       "updated_at": "2026-11-17T20:58:37+13:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "74158",
       "size_prices": [
         {
@@ -2332,7 +2332,7 @@
       "price_min_nzd": 30.0,
       "price_max_nzd": 65.0,
       "updated_at": "2026-10-20T20:13:24+13:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "SL28, SL34, Ruiru 11, Batian",
       "size_prices": [
         {
@@ -2362,7 +2362,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 98.0,
       "updated_at": "2026-10-20T20:12:58+13:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "74110, 74112, 74165",
       "size_prices": [
         {
@@ -2396,7 +2396,7 @@
       "price_min_nzd": 25.0,
       "price_max_nzd": 25.0,
       "updated_at": "2026-09-29T12:22:49+13:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -2422,7 +2422,7 @@
       "price_min_nzd": 27.0,
       "price_max_nzd": 57.0,
       "updated_at": "2026-08-18T11:14:25+12:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "Heirloom + Castillo",
       "size_prices": [
         {
@@ -2452,7 +2452,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 56.0,
       "updated_at": "2026-07-22T18:55:38+12:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "Heirloom + Pink Bourbon",
       "size_prices": [
         {
@@ -2482,7 +2482,7 @@
       "price_min_nzd": 27.0,
       "price_max_nzd": 27.0,
       "updated_at": "2026-06-23T20:52:19+12:00",
-      "scraped_at": "2026-12-10T07:39:31+00:00",
+      "scraped_at": "2026-12-11T09:14:29+00:00",
       "varietal": "Gesha",
       "size_prices": [
         {
@@ -2508,7 +2508,7 @@
       "price_min_nzd": 48.0,
       "price_max_nzd": 108.0,
       "updated_at": "2026-11-17T20:58:53+13:00",
-      "scraped_at": "2026-12-10T07:39:48+00:00",
+      "scraped_at": "2026-12-11T09:14:49+00:00",
       "varietal": "74158",
       "size_prices": [
         {
@@ -2538,7 +2538,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 98.0,
       "updated_at": "2026-10-20T20:13:13+13:00",
-      "scraped_at": "2026-12-10T07:39:48+00:00",
+      "scraped_at": "2026-12-11T09:14:49+00:00",
       "varietal": "74110, 74112, 74165",
       "size_prices": [
         {
@@ -2572,7 +2572,7 @@
       "price_min_nzd": 27.0,
       "price_max_nzd": 57.0,
       "updated_at": "2026-08-18T11:14:10+12:00",
-      "scraped_at": "2026-12-10T07:39:48+00:00",
+      "scraped_at": "2026-12-11T09:14:49+00:00",
       "varietal": "Heirloom + Castillo",
       "size_prices": [
         {
@@ -2602,7 +2602,7 @@
       "price_min_nzd": 26.0,
       "price_max_nzd": 56.0,
       "updated_at": "2026-07-22T19:18:50+12:00",
-      "scraped_at": "2026-12-10T07:39:48+00:00",
+      "scraped_at": "2026-12-11T09:14:49+00:00",
       "varietal": "Heirloom + Pink Bourbon",
       "size_prices": [
         {
@@ -2623,40 +2623,6 @@
     },
     {
       "source": "vanguardcoffee.co.nz",
-      "product_id": 16423873609866,
-      "title": "Juan David Puerta \u2013 Bubble Gum Caturra",
-      "category": "filter roast",
-      "handle": "juan-david-puerta-bubble-gum-caturra",
-      "product_url": "https://vanguardcoffee.co.nz/products/juan-david-puerta-bubble-gum-caturra",
-      "available": true,
-      "price_min_nzd": 38.0,
-      "price_max_nzd": 115.0,
-      "updated_at": "2026-12-01T14:20:07+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
-      "varietal": "Caturra",
-      "size_prices": [
-        {
-          "size_grams": 250.0,
-          "price_nzd": 38.0
-        },
-        {
-          "size_grams": 500.0,
-          "price_nzd": 67.0
-        },
-        {
-          "size_grams": 1000.0,
-          "price_nzd": 115.0
-        }
-      ],
-      "origin_country": "Colombia",
-      "producer": "unknown",
-      "process": "unknown",
-      "decaf": false,
-      "description": "Think of the first chew of Hubba Bubba, then a scoop of Goody Goody Gum Drops from the dairy. That\u2019s what we tasted in Juan David Puerta\u2019s Caturra from La Sirena in Colombia. We roast it for filter, and it makes a lovely flat white.\n\nTasting notes\nHubba Bubba Bubble Gum \u00b7 Goody Goody Gum Drops Ice Cream\n\nProducer \u00b7 Juan David Puerta\nFarm \u00b7 La Sirena\nRegion \u00b7 Armenia, Quind\u00edo, Colombia\nAltitude \u00b7 1,300\u20131,450 m.a.s.l.\nVariety \u00b7 Caturra\nProcess \u00b7 Washed, co-fermented with bubble gum\n\nAt Cofinet\u2019s La Pradera processing centre, whole cherries ferment with bubble gum for 80 hours before pulping, washing and drying.",
-      "flavour_notes": "Hubba Bubba Bubble Gum \u00b7 Goody Goody Gum Drops Ice Cream"
-    },
-    {
-      "source": "vanguardcoffee.co.nz",
       "product_id": 9449621979274,
       "title": "Leonid Ram\u00edrez Anaerobic Washed Castillo",
       "category": "filter roast",
@@ -2666,7 +2632,7 @@
       "price_min_nzd": 25.5,
       "price_max_nzd": 70.0,
       "updated_at": "2026-12-03T08:55:14+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "Castillo",
       "size_prices": [
         {
@@ -2700,7 +2666,7 @@
       "price_min_nzd": 62.0,
       "price_max_nzd": 62.0,
       "updated_at": "2026-11-05T13:56:02+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "Orange Wush Wush",
       "size_prices": [
         {
@@ -2726,13 +2692,9 @@
       "price_min_nzd": 20.5,
       "price_max_nzd": 60.0,
       "updated_at": "2026-10-12T13:55:30+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "Yellow Arara",
       "size_prices": [
-        {
-          "size_grams": 250.0,
-          "price_nzd": 20.5
-        },
         {
           "size_grams": 500.0,
           "price_nzd": 35.0
@@ -2760,7 +2722,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 75.0,
       "updated_at": "2026-10-12T12:48:32+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "Ethiopian Landrace",
       "size_prices": [
         {
@@ -2794,7 +2756,7 @@
       "price_min_nzd": 40.0,
       "price_max_nzd": 120.0,
       "updated_at": "2026-12-03T08:55:13+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "Ethiopian Landrace",
       "size_prices": [
         {
@@ -2828,7 +2790,7 @@
       "price_min_nzd": 44.0,
       "price_max_nzd": 276.0,
       "updated_at": "2026-06-09T10:00:51+12:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -2870,7 +2832,7 @@
       "price_min_nzd": 25.0,
       "price_max_nzd": 80.0,
       "updated_at": "2026-12-07T10:58:34+13:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -2904,7 +2866,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 50.0,
       "updated_at": "2022-09-21T12:12:51+12:00",
-      "scraped_at": "2026-12-10T07:39:55+00:00",
+      "scraped_at": "2026-12-11T09:14:57+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -2918,10 +2880,10 @@
       ],
       "origin_country": "unknown",
       "producer": "unknown",
-      "process": "Decaf",
+      "process": "unknown",
       "decaf": false,
       "description": "A NEW COFFEE TO DISCOVER WITH EVERY DELIVERY\n\nA rotating selection of exceptional small-lot filter coffees from producers around the world. Selected for their quality, character and individuality, and roasted fresh in Dunedin. Something new to look forward to with every delivery.\n\nTHE DISCOVERY\n\nAlways something new. Explore different origins, varieties and processing styles as our seasonal releases change.\n\nCurated by Vanguard. We choose coffees that celebrate the work of producers and the distinct character of each lot, roasting for clarity, sweetness and complexity.\n\nMade for your routine. Choose your coffee quantity, grind preference and delivery frequency.\n\nHOW IT WORKS\n\nChoose your preferred coffee quantity and grind.\n\nSelect a delivery frequency: weekly, fortnightly, monthly or every six weeks.\n\nWe roast our subscription coffees fresh and dispatch on Tuesdays, with free shipping throughout New Zealand.\n\nDiscover the next coffee in the rotation with each delivery.",
-      "flavour_notes": "Fruity, Spicy, Chocolatey"
+      "flavour_notes": "Fruits, Spices, Chocolate"
     },
     {
       "source": "vanguardcoffee.co.nz",
@@ -2934,7 +2896,7 @@
       "price_min_nzd": 20.0,
       "price_max_nzd": 68.0,
       "updated_at": "2020-03-04T11:42:47+13:00",
-      "scraped_at": "2026-12-10T07:43:19+00:00",
+      "scraped_at": "2026-12-11T09:18:26+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -2968,7 +2930,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 60.0,
       "updated_at": "2026-04-02T09:31:14+13:00",
-      "scraped_at": "2026-12-10T07:43:19+00:00",
+      "scraped_at": "2026-12-11T09:18:26+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -3002,7 +2964,7 @@
       "price_min_nzd": 19.0,
       "price_max_nzd": 60.0,
       "updated_at": "2021-10-06T12:42:49+13:00",
-      "scraped_at": "2026-12-10T07:43:19+00:00",
+      "scraped_at": "2026-12-11T09:18:26+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -3036,7 +2998,7 @@
       "price_min_nzd": 22.0,
       "price_max_nzd": 70.0,
       "updated_at": "2026-12-03T08:55:12+13:00",
-      "scraped_at": "2026-12-10T07:43:19+00:00",
+      "scraped_at": "2026-12-11T09:18:26+00:00",
       "varietal": "Yellow Arara, SL28, SL34, Mixed",
       "size_prices": [
         {
@@ -3070,7 +3032,7 @@
       "price_min_nzd": 21.0,
       "price_max_nzd": 68.0,
       "updated_at": "2025-10-03T13:33:49+13:00",
-      "scraped_at": "2026-12-10T07:43:19+00:00",
+      "scraped_at": "2026-12-11T09:18:26+00:00",
       "varietal": "Castillo, Colombia, Caturra",
       "size_prices": [
         {
@@ -3104,7 +3066,7 @@
       "price_min_nzd": 26.09,
       "price_max_nzd": 26.09,
       "updated_at": "2026-06-16T15:42:16+12:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Castillo",
       "size_prices": [
         {
@@ -3130,7 +3092,7 @@
       "price_min_nzd": 24.35,
       "price_max_nzd": 24.35,
       "updated_at": "2026-09-16T11:18:35+12:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -3156,7 +3118,7 @@
       "price_min_nzd": 20.87,
       "price_max_nzd": 20.87,
       "updated_at": "2026-09-16T11:18:37+12:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Bourbon",
       "size_prices": [
         {
@@ -3182,7 +3144,7 @@
       "price_min_nzd": 26.09,
       "price_max_nzd": 26.09,
       "updated_at": "2026-10-28T10:45:36+13:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Caturra, Bourbon",
       "size_prices": [
         {
@@ -3208,7 +3170,7 @@
       "price_min_nzd": 20.87,
       "price_max_nzd": 20.87,
       "updated_at": "2026-09-20T19:32:59+12:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Ruiru 11, SL28, SL34",
       "size_prices": [
         {
@@ -3234,7 +3196,7 @@
       "price_min_nzd": 31.3,
       "price_max_nzd": 31.3,
       "updated_at": "2026-11-25T16:28:02+13:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Pink Bourbon",
       "size_prices": [
         {
@@ -3260,7 +3222,7 @@
       "price_min_nzd": 56.52,
       "price_max_nzd": 56.52,
       "updated_at": "2026-11-25T16:27:52+13:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Java",
       "size_prices": [
         {
@@ -3286,7 +3248,7 @@
       "price_min_nzd": 47.83,
       "price_max_nzd": 47.83,
       "updated_at": "2026-11-25T16:28:01+13:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Maragogype, Caturra",
       "size_prices": [
         {
@@ -3312,7 +3274,7 @@
       "price_min_nzd": 56.52,
       "price_max_nzd": 56.52,
       "updated_at": "2026-11-25T16:27:50+13:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Java",
       "size_prices": [
         {
@@ -3338,7 +3300,7 @@
       "price_min_nzd": 78.26,
       "price_max_nzd": 78.26,
       "updated_at": "2026-11-25T16:28:02+13:00",
-      "scraped_at": "2026-12-10T07:43:27+00:00",
+      "scraped_at": "2026-12-11T09:18:37+00:00",
       "varietal": "Gesha",
       "size_prices": [
         {
@@ -3364,7 +3326,7 @@
       "price_min_nzd": 14.78,
       "price_max_nzd": 59.13,
       "updated_at": "2012-02-21T17:16:00+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3398,7 +3360,7 @@
       "price_min_nzd": 14.78,
       "price_max_nzd": 59.13,
       "updated_at": "2026-11-03T16:01:58+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3432,7 +3394,7 @@
       "price_min_nzd": 14.78,
       "price_max_nzd": 59.13,
       "updated_at": "2021-04-30T16:05:25+12:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3466,7 +3428,7 @@
       "price_min_nzd": 15.65,
       "price_max_nzd": 62.61,
       "updated_at": "2016-07-13T10:19:18+12:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3500,7 +3462,7 @@
       "price_min_nzd": 14.78,
       "price_max_nzd": 59.13,
       "updated_at": "2021-06-29T11:59:56+12:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3534,7 +3496,7 @@
       "price_min_nzd": 14.78,
       "price_max_nzd": 59.13,
       "updated_at": "2016-07-13T10:19:19+12:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3568,7 +3530,7 @@
       "price_min_nzd": 17.39,
       "price_max_nzd": 69.56,
       "updated_at": "2021-11-16T09:53:37+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3585,7 +3547,7 @@
         }
       ],
       "origin_country": "Honduras",
-      "producer": "Cocafal Cooperative",
+      "producer": "CocaFalC",
       "process": "Decaf",
       "decaf": true,
       "description": "Milk chocolate and apricot are the central notes in this Swiss Water decaf from western Honduras.\n\nThe coffee comes from the COCAFCAL cooperative in Capucas, Cop\u00e1n, where it is grown at 1,450\u20131,600m. The cooperative was founded in 1999 and brings together growers from the surrounding coffee-producing region.",
@@ -3602,7 +3564,7 @@
       "price_min_nzd": 15.22,
       "price_max_nzd": 60.87,
       "updated_at": "2020-07-15T11:15:19+12:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "Typica",
       "size_prices": [
         {
@@ -3636,7 +3598,7 @@
       "price_min_nzd": 17.39,
       "price_max_nzd": 69.56,
       "updated_at": "2023-11-23T17:00:50+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3670,7 +3632,7 @@
       "price_min_nzd": 15.22,
       "price_max_nzd": 60.87,
       "updated_at": "2023-03-30T15:46:06+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3704,7 +3666,7 @@
       "price_min_nzd": 15.65,
       "price_max_nzd": 62.61,
       "updated_at": "2023-02-26T20:36:00+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3738,7 +3700,7 @@
       "price_min_nzd": 16.96,
       "price_max_nzd": 16.96,
       "updated_at": "2023-04-11T09:51:18+12:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "Marcala",
       "size_prices": [
         {
@@ -3764,7 +3726,7 @@
       "price_min_nzd": 19.13,
       "price_max_nzd": 76.52,
       "updated_at": "2025-03-31T19:57:26+13:00",
-      "scraped_at": "2026-12-10T07:44:26+00:00",
+      "scraped_at": "2026-12-11T09:19:35+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -3798,7 +3760,7 @@
       "price_min_nzd": 45.0,
       "price_max_nzd": 202.5,
       "updated_at": "2026-11-06T16:35:45+13:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -3828,7 +3790,7 @@
       "price_min_nzd": 36.0,
       "price_max_nzd": 130.0,
       "updated_at": "2026-09-14T17:37:29+12:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "San Isidro",
       "size_prices": [
         {
@@ -3858,7 +3820,7 @@
       "price_min_nzd": 45.0,
       "price_max_nzd": 202.5,
       "updated_at": "2026-10-06T12:45:09+13:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "74110, 74112, 74165",
       "size_prices": [
         {
@@ -3888,7 +3850,7 @@
       "price_min_nzd": 39.0,
       "price_max_nzd": 140.4,
       "updated_at": "2026-12-01T11:22:51+13:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -3909,6 +3871,36 @@
     },
     {
       "source": "greyroastingco.com",
+      "product_id": 9280577241159,
+      "title": "Aricha, Yirgacheffe, Ethiopia - Natural 250GM",
+      "category": "filter roast",
+      "handle": "aricha-ethiopia-natural-250gm",
+      "product_url": "https://greyroastingco.com/products/aricha-ethiopia-natural-250gm",
+      "available": true,
+      "price_min_nzd": 30.0,
+      "price_max_nzd": 108.0,
+      "updated_at": "2026-12-11T17:09:06+13:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
+      "varietal": "Heirloom",
+      "size_prices": [
+        {
+          "size_grams": 250.0,
+          "price_nzd": 30.0
+        },
+        {
+          "size_grams": 1000.0,
+          "price_nzd": 108.0
+        }
+      ],
+      "origin_country": "Ethiopia",
+      "producer": "Aricha, Yirgacheffe, Ethiopia",
+      "process": "Natural",
+      "decaf": false,
+      "description": "Cupping Notes: Strawberry, Cherry, Apricot, Citrus\nVarietal: Heirloom\nReigon: Yirgacheffe\nProcess: Natural\n\nOur V60 Recipe - a great starting point for brewing all of our coffees\nRatio: 16g coffee to 250g water\nWater Temperature: 90C\nBrew Time: 2:30-3:00m\n\nThree Pour Method\n- First pour, 50g of hot water, allow coffee to bloom for 35 seconds\n- Second pour, continue the pour until you reach 150g hot water in total\n- Third pour to 250g of hot water in total (start this pour when the water reaches the coffee bed)\n- Enjoy\n\n*Prime window for drinking is 2 to 4 weeks post roast.\nIf the coffee is fresh be sure to bloom 40 seconds.\n\n*A reminder that no exchanges or returns will be approved in the case of mistaken ordering - Please double check your grind preferences",
+      "flavour_notes": "Strawberry, Cherry, Apricot, Citrus"
+    },
+    {
+      "source": "greyroastingco.com",
       "product_id": 9224275918919,
       "title": "Bishan Wate, Guji, Ethiopia - Washed - Heirloom",
       "category": "filter roast",
@@ -3918,7 +3910,7 @@
       "price_min_nzd": 30.0,
       "price_max_nzd": 108.0,
       "updated_at": "2026-12-03T10:55:20+13:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "Heirloom",
       "size_prices": [
         {
@@ -3948,7 +3940,7 @@
       "price_min_nzd": 30.0,
       "price_max_nzd": 110.0,
       "updated_at": "2026-11-10T14:25:06+13:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "Sl-28, Sl-34, Batian, Ruiru",
       "size_prices": [
         {
@@ -3978,7 +3970,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 100.0,
       "updated_at": "2026-07-27T17:19:40+12:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "Catimor, Typica",
       "size_prices": [
         {
@@ -4008,7 +4000,7 @@
       "price_min_nzd": 26.5,
       "price_max_nzd": 95.4,
       "updated_at": "2026-10-26T11:43:32+13:00",
-      "scraped_at": "2026-12-10T07:47:44+00:00",
+      "scraped_at": "2026-12-11T09:22:53+00:00",
       "varietal": "Caturra, Catuai, Obata",
       "size_prices": [
         {
@@ -4038,7 +4030,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 500.0,
       "updated_at": "2023-12-06T17:10:11+13:00",
-      "scraped_at": "2026-12-10T07:47:50+00:00",
+      "scraped_at": "2026-12-11T09:23:00+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -4084,7 +4076,7 @@
       "price_min_nzd": 18.0,
       "price_max_nzd": 500.0,
       "updated_at": "2023-11-02T15:24:59+13:00",
-      "scraped_at": "2026-12-10T07:47:50+00:00",
+      "scraped_at": "2026-12-11T09:23:00+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -4130,7 +4122,7 @@
       "price_min_nzd": 22.0,
       "price_max_nzd": 80.0,
       "updated_at": "2019-12-30T14:39:26+13:00",
-      "scraped_at": "2026-12-10T07:47:50+00:00",
+      "scraped_at": "2026-12-11T09:23:00+00:00",
       "varietal": "Castillo",
       "size_prices": [
         {
@@ -4164,7 +4156,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 100.0,
       "updated_at": "2026-10-27T13:55:23+13:00",
-      "scraped_at": "2026-12-10T07:47:50+00:00",
+      "scraped_at": "2026-12-11T09:23:00+00:00",
       "varietal": "Catimor, Typica",
       "size_prices": [
         {
@@ -4194,7 +4186,7 @@
       "price_min_nzd": 40.99,
       "price_max_nzd": 156.99,
       "updated_at": "2026-10-27T11:00:29+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Typica",
       "size_prices": [
         {
@@ -4215,6 +4207,66 @@
     },
     {
       "source": "slowcoffee.co.nz",
+      "product_id": 8468647641258,
+      "title": "Orange Sunset | Colombian Decaf",
+      "category": "filter roast",
+      "handle": "orange-sunset-colombian-decaf",
+      "product_url": "https://slowcoffee.co.nz/products/orange-sunset-colombian-decaf",
+      "available": true,
+      "price_min_nzd": 29.99,
+      "price_max_nzd": 129.99,
+      "updated_at": "2026-06-28T16:46:05+12:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
+      "varietal": "Castillo",
+      "size_prices": [
+        {
+          "size_grams": 200.0,
+          "price_nzd": 29.99
+        },
+        {
+          "size_grams": 1000.0,
+          "price_nzd": 129.99
+        }
+      ],
+      "origin_country": "Colombia",
+      "producer": "unknown",
+      "process": "Decaf",
+      "decaf": true,
+      "description": "Our first ever decaf - and worth the wait.\n\nEver been sitting on the couch enjoying a book or watching a beautiful movie and thought, damn I'd love a delicious coffee right now. But, you're torn between that and wanting to sleep? Yep, same. We use to choose sleep and wait until morning for another delicious but now it's no more.\n\nThis decaf is an exceptional coffee on its own let alone the fact you can brew it at anytime, for any brew method and it tastes exceptional. Enjoy!",
+      "flavour_notes": "Orange, Guava"
+    },
+    {
+      "source": "slowcoffee.co.nz",
+      "product_id": 8623945941162,
+      "title": "Strawberries and Cream | Ethiopia",
+      "category": "filter roast",
+      "handle": "strawberries-and-cream-ethiopia",
+      "product_url": "https://slowcoffee.co.nz/products/strawberries-and-cream-ethiopia",
+      "available": true,
+      "price_min_nzd": 52.99,
+      "price_max_nzd": 195.99,
+      "updated_at": "2026-09-22T10:48:21+12:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
+      "varietal": "unknown",
+      "size_prices": [
+        {
+          "size_grams": 200.0,
+          "price_nzd": 52.99
+        },
+        {
+          "size_grams": 1000.0,
+          "price_nzd": 195.99
+        }
+      ],
+      "origin_country": "Ethiopia",
+      "producer": "Urabeast",
+      "process": "Natural",
+      "decaf": false,
+      "description": "Some flavours you don't have to explain. Strawberries and Cream opens exactly the way it sounds - ripe strawberry first, then a smooth vanilla cream that settles over the whole cup. A light touch of lemon keeps it fresh.\n\nThis Grade 1 lot from the Urabeast station in Guji is dried as whole cherry through a carefully controlled, kombucha-inspired fermentation. Naturally occurring yeasts and bacteria build layers of fruit and sweetness while the cherries dry slowly.\n\nWe've roasted it for filter - soft, creamy and quietly nostalgic.",
+      "flavour_notes": "Strawberries, Strawberry, Vanilla, Lemon"
+    },
+    {
+      "source": "slowcoffee.co.nz",
       "product_id": 8623946825898,
       "title": "Peach Petal | Colombia",
       "category": "filter roast",
@@ -4224,7 +4276,7 @@
       "price_min_nzd": 72.99,
       "price_max_nzd": 618.99,
       "updated_at": "2026-10-06T10:25:28+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Gesha",
       "size_prices": [
         {
@@ -4254,7 +4306,7 @@
       "price_min_nzd": 42.99,
       "price_max_nzd": 165.99,
       "updated_at": "2026-11-24T10:54:52+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Bourbon, Typica, Tabi",
       "size_prices": [
         {
@@ -4284,7 +4336,7 @@
       "price_min_nzd": 41.99,
       "price_max_nzd": 161.99,
       "updated_at": "2026-11-24T10:54:53+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Typica, Java, Catimor",
       "size_prices": [
         {
@@ -4314,7 +4366,7 @@
       "price_min_nzd": 79.99,
       "price_max_nzd": 355.99,
       "updated_at": "2026-11-24T10:54:55+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Papayo",
       "size_prices": [
         {
@@ -4344,7 +4396,7 @@
       "price_min_nzd": 79.99,
       "price_max_nzd": 352.99,
       "updated_at": "2026-11-24T10:54:57+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Omblig6N",
       "size_prices": [
         {
@@ -4374,7 +4426,7 @@
       "price_min_nzd": 53.99,
       "price_max_nzd": 216.99,
       "updated_at": "2026-11-24T10:55:01+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4404,7 +4456,7 @@
       "price_min_nzd": 53.99,
       "price_max_nzd": 220.99,
       "updated_at": "2026-11-24T10:55:02+13:00",
-      "scraped_at": "2026-12-10T07:47:52+00:00",
+      "scraped_at": "2026-12-11T09:23:02+00:00",
       "varietal": "Geisha",
       "size_prices": [
         {
@@ -4434,7 +4486,7 @@
       "price_min_nzd": 32.99,
       "price_max_nzd": 122.99,
       "updated_at": "2026-09-08T10:35:21+12:00",
-      "scraped_at": "2026-12-10T07:48:45+00:00",
+      "scraped_at": "2026-12-11T09:23:57+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -4464,7 +4516,7 @@
       "price_min_nzd": 19.99,
       "price_max_nzd": 69.99,
       "updated_at": "2025-02-11T17:59:21+13:00",
-      "scraped_at": "2026-12-10T07:48:45+00:00",
+      "scraped_at": "2026-12-11T09:23:57+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4494,7 +4546,7 @@
       "price_min_nzd": 29.99,
       "price_max_nzd": 119.99,
       "updated_at": "2026-12-01T13:28:28+13:00",
-      "scraped_at": "2026-12-10T07:48:45+00:00",
+      "scraped_at": "2026-12-11T09:23:57+00:00",
       "varietal": "Heirloom",
       "size_prices": [
         {
@@ -4520,7 +4572,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 28.0,
       "updated_at": "2026-12-10T05:47:27+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Kartika, Lini S795, P88",
       "size_prices": [
         {
@@ -4546,7 +4598,7 @@
       "price_min_nzd": 38.0,
       "price_max_nzd": 74.0,
       "updated_at": "2026-12-10T05:46:59+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Yellow Sudan Rume",
       "size_prices": [
         {
@@ -4576,7 +4628,7 @@
       "price_min_nzd": 32.0,
       "price_max_nzd": 32.0,
       "updated_at": "2026-12-10T05:47:13+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Ruiru 11, SL34, SL28, Batian",
       "size_prices": [
         {
@@ -4602,7 +4654,7 @@
       "price_min_nzd": 42.0,
       "price_max_nzd": 42.0,
       "updated_at": "2026-11-19T07:05:04+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -4628,7 +4680,7 @@
       "price_min_nzd": 36.0,
       "price_max_nzd": 36.0,
       "updated_at": "2026-11-11T16:00:14+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Caturra",
       "size_prices": [
         {
@@ -4654,7 +4706,7 @@
       "price_min_nzd": 40.0,
       "price_max_nzd": 40.0,
       "updated_at": "2026-11-23T06:46:24+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Caturra, Red Bourbon",
       "size_prices": [
         {
@@ -4680,7 +4732,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 54.0,
       "updated_at": "2026-05-27T19:15:37+12:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4697,7 +4749,7 @@
       "process": "Decaf",
       "decaf": false,
       "description": "Next shipping date: 10/12\n\nSubscription Details:\n\nOrders will be shipped on the second Thursday of each month after being freshly roasted. Make sure you are signed up before the 7th to get included in that month's order. When ordering, you\u2019ll be charged today for the first order, then going forward on the 7th for the 2 months after.\n\nHand-picked by our Head Roaster and delivered to your door over the next three months. A well-deserved treat for yourself, or the perfect gift for that special person in your life. Choose how many bags you want and then let us know where to send the coffee!\n\nRoasted right here in Arrowtown, Aotearoa.\nFree delivery on all subscriptions.\n\nEvery now and then, we may want to share something extra special. This may result in you receiving a bag of 100-125g, of course, it'll still be of equal or higher value.",
-      "flavour_notes": "Flavor Notes, Fruits, Spices, Chocolate, Nuts, Caramel, Citrus, Herbal, Woody, Earth, Moldy"
+      "flavour_notes": "unknown"
     },
     {
       "source": "wolfcoffee.co.nz",
@@ -4710,7 +4762,7 @@
       "price_min_nzd": 28.0,
       "price_max_nzd": 54.0,
       "updated_at": "2026-05-27T19:15:59+12:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4740,7 +4792,7 @@
       "price_min_nzd": 24.0,
       "price_max_nzd": 108.0,
       "updated_at": "2025-10-30T10:07:28+13:00",
-      "scraped_at": "2026-12-10T07:49:12+00:00",
+      "scraped_at": "2026-12-11T09:24:23+00:00",
       "varietal": "Caturra, Castillo",
       "size_prices": [
         {
@@ -4770,7 +4822,7 @@
       "price_min_nzd": 20.0,
       "price_max_nzd": 74.0,
       "updated_at": "2019-10-29T09:26:57+13:00",
-      "scraped_at": "2026-12-10T07:50:01+00:00",
+      "scraped_at": "2026-12-11T09:25:12+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -4804,7 +4856,7 @@
       "price_min_nzd": 20.0,
       "price_max_nzd": 74.0,
       "updated_at": "2024-03-26T14:19:38+13:00",
-      "scraped_at": "2026-12-10T07:50:01+00:00",
+      "scraped_at": "2026-12-11T09:25:12+00:00",
       "varietal": "Mixed",
       "size_prices": [
         {
@@ -4838,7 +4890,7 @@
       "price_min_nzd": 22.0,
       "price_max_nzd": 22.0,
       "updated_at": "2026-03-09T06:53:57+13:00",
-      "scraped_at": "2026-12-10T07:50:01+00:00",
+      "scraped_at": "2026-12-11T09:25:12+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4864,7 +4916,7 @@
       "price_min_nzd": 60.0,
       "price_max_nzd": 222.0,
       "updated_at": "2026-11-09T15:32:23+13:00",
-      "scraped_at": "2026-12-10T07:50:01+00:00",
+      "scraped_at": "2026-12-11T09:25:12+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4910,7 +4962,7 @@
       "price_min_nzd": 120.0,
       "price_max_nzd": 444.0,
       "updated_at": "2026-12-02T15:51:29+13:00",
-      "scraped_at": "2026-12-10T07:50:01+00:00",
+      "scraped_at": "2026-12-11T09:25:12+00:00",
       "varietal": "unknown",
       "size_prices": [
         {
@@ -4956,7 +5008,7 @@
       "price_min_nzd": 38.0,
       "price_max_nzd": 38.0,
       "updated_at": "2026-03-12T13:38:59+13:00",
-      "scraped_at": "2026-12-10T07:50:01+00:00",
+      "scraped_at": "2026-12-11T09:25:12+00:00",
       "varietal": "unknown",
       "size_prices": [],
       "origin_country": "Colombia, Ethiopia, Brazil",
